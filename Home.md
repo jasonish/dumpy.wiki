@@ -1,1 +1,1 @@
-[DumpyApi]
+[[DumpyApi|Dumpy API]]
